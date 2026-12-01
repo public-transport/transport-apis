@@ -26,15 +26,14 @@
     }
   },
   "options": {
-    "endpoint": "https://fahrinfo.vbb.de/bin/mgate.exe",
+    "endpoint": "https://vbb.hafas.cloud/gate",
     "client": {
       "type": "WEB",
       "id": "VBB",
       "name": "VBB WebApp",
       "l": "vs_webapp_vbb"
     },
-    "ext": "VBB.1",
-    "ver": "1.33",
+    "ver": "1.77",
     "auth": {
       "type": "AID",
       "aid": "hafas-vbb-webapp"
